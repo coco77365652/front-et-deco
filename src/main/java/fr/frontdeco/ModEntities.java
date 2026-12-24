@@ -41,7 +41,7 @@ public final class ModEntities {
         SpawnPlacements.register(type, SpawnPlacementTypes.ON_GROUND,
                 Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, Monster::checkMonsterSpawnRules);
         BiomeModifications.addSpawn(BiomeSelectors.foundInOverworld(), MobCategory.MONSTER, type, weight, 1, 2);
-        EGGS.add(ModContent.item(name + "_oeuf", SpawnEggItem::new, new Item.Properties().spawns(type)));
+        EGGS.add(ModContent.item(name + "_oeuf", SpawnEggItem::new, new Item.Properties().spawnEgg(type)));
         return type;
     }
 
