@@ -1,0 +1,107 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "caisse": "frontdeco:block/caisse",
+    "metal_noir": "frontdeco:block/metal_noir",
+    "tissu_rouge": "frontdeco:block/tissu_rouge",
+    "particle": "frontdeco:block/caisse"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        0,
+        4
+      ],
+      "to": [
+        12,
+        2,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#caisse"
+        },
+        "south": {
+          "texture": "#caisse"
+        },
+        "east": {
+          "texture": "#caisse"
+        },
+        "west": {
+          "texture": "#caisse"
+        },
+        "up": {
+          "texture": "#caisse"
+        },
+        "down": {
+          "texture": "#caisse"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        2,
+        6
+      ],
+      "to": [
+        10,
+        3,
+        10
+      ],
+      "faces": {
+        "north": {
+          "texture": "#metal_noir"
+        },
+        "south": {
+          "texture": "#metal_noir"
+        },
+        "east": {
+          "texture": "#metal_noir"
+        },
+        "west": {
+          "texture": "#metal_noir"
+        },
+        "up": {
+          "texture": "#metal_noir"
+        },
+        "down": {
+          "texture": "#metal_noir"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        3,
+        7
+      ],
+      "to": [
+        9,
+        4,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#tissu_rouge"
+        },
+        "south": {
+          "texture": "#tissu_rouge"
+        },
+        "east": {
+          "texture": "#tissu_rouge"
+        },
+        "west": {
+          "texture": "#tissu_rouge"
+        },
+        "up": {
+          "texture": "#tissu_rouge"
+        },
+        "down": {
+          "texture": "#tissu_rouge"
+        }
+      }
+    }
+  ]
+}

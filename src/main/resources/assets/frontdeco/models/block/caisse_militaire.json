@@ -1,0 +1,73 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "caisse": "frontdeco:block/caisse",
+    "particle": "frontdeco:block/caisse"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        13,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#caisse"
+        },
+        "south": {
+          "texture": "#caisse"
+        },
+        "east": {
+          "texture": "#caisse"
+        },
+        "west": {
+          "texture": "#caisse"
+        },
+        "up": {
+          "texture": "#caisse"
+        },
+        "down": {
+          "texture": "#caisse"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        13,
+        0
+      ],
+      "to": [
+        16,
+        15,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#caisse"
+        },
+        "south": {
+          "texture": "#caisse"
+        },
+        "east": {
+          "texture": "#caisse"
+        },
+        "west": {
+          "texture": "#caisse"
+        },
+        "up": {
+          "texture": "#caisse"
+        },
+        "down": {
+          "texture": "#caisse"
+        }
+      }
+    }
+  ]
+}

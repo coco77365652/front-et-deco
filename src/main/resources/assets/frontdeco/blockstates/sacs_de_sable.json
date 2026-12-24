@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "frontdeco:block/sacs_de_sable"
+    },
+    "facing=east": {
+      "model": "frontdeco:block/sacs_de_sable",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "frontdeco:block/sacs_de_sable",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "frontdeco:block/sacs_de_sable",
+      "y": 270
+    }
+  }
+}

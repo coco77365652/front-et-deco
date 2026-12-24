@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "III",
+    " RW"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "W": "minecraft:oak_planks",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "frontdeco:fusil",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AB",
+    "BA"
+  ],
+  "key": {
+    "A": "minecraft:sand",
+    "B": "minecraft:brown_dye"
+  },
+  "result": {
+    "id": "frontdeco:camo_desert",
+    "count": 8
+  }
+}

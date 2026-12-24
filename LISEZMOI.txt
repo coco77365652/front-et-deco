@@ -1,0 +1,12 @@
+FRONT ET DÉCO - mod Fabric pour Minecraft 26.3 (pas encore compilé ni testé)
+
+OBTENIR LE .JAR
+1. Sur github.com : New repository, nom "front-et-deco", Create.
+2. "uploading an existing file" : glisse le CONTENU du dossier décompressé, puis Commit.
+3. Le dossier .github est parfois ignoré (caché). S'il manque : Add file > Create new file,
+   nom .github/workflows/build.yml, colle le contenu de build.yml.
+4. Onglet Actions > dernière exécution > Artifacts > front-et-deco.
+   En cas de croix rouge, copie l'erreur à Claude.
+
+INSTALLER
+Fabric Loader 26.3 + Fabric API + le .jar dans le dossier mods.

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AB",
+    "BA"
+  ],
+  "key": {
+    "A": "minecraft:stone",
+    "B": "minecraft:quartz"
+  },
+  "result": {
+    "id": "frontdeco:briques_marbre",
+    "count": 8
+  }
+}

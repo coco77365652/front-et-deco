@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AAA"
+  ],
+  "key": {
+    "A": "frontdeco:camo_foret"
+  },
+  "result": {
+    "id": "frontdeco:camo_foret_dalle",
+    "count": 6
+  }
+}

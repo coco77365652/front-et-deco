@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "G",
+    "I",
+    "I"
+  ],
+  "key": {
+    "G": "minecraft:glowstone_dust",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "frontdeco:lampadaire",
+    "count": 2
+  }
+}

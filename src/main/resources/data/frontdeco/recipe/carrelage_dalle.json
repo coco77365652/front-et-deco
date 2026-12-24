@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AAA"
+  ],
+  "key": {
+    "A": "frontdeco:carrelage"
+  },
+  "result": {
+    "id": "frontdeco:carrelage_dalle",
+    "count": 6
+  }
+}

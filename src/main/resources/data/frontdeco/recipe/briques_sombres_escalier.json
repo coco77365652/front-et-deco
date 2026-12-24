@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "A  ",
+    "AA ",
+    "AAA"
+  ],
+  "key": {
+    "A": "frontdeco:briques_sombres"
+  },
+  "result": {
+    "id": "frontdeco:briques_sombres_escalier",
+    "count": 4
+  }
+}

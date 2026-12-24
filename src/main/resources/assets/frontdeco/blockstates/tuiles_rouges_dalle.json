@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "frontdeco:block/tuiles_rouges_dalle"
+    },
+    "type=top": {
+      "model": "frontdeco:block/tuiles_rouges_dalle_haut"
+    },
+    "type=double": {
+      "model": "frontdeco:block/tuiles_rouges"
+    }
+  }
+}

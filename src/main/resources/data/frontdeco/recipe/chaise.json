@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "A  ",
+    "AAA",
+    "B B"
+  ],
+  "key": {
+    "A": "minecraft:oak_planks",
+    "B": "minecraft:stick"
+  },
+  "result": {
+    "id": "frontdeco:chaise",
+    "count": 2
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "frontdeco:block/chaise"
+    },
+    "facing=east": {
+      "model": "frontdeco:block/chaise",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "frontdeco:block/chaise",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "frontdeco:block/chaise",
+      "y": 270
+    }
+  }
+}

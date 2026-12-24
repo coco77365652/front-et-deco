@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PPP",
+    "PPP",
+    "I I"
+  ],
+  "key": {
+    "P": "minecraft:spruce_planks",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "frontdeco:banc",
+    "count": 2
+  }
+}

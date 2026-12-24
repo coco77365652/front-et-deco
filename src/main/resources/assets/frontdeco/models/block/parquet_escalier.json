@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "frontdeco:block/parquet",
+    "top": "frontdeco:block/parquet",
+    "side": "frontdeco:block/parquet"
+  }
+}

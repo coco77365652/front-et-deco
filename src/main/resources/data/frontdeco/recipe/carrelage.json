@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AB",
+    "BA"
+  ],
+  "key": {
+    "A": "minecraft:stone",
+    "B": "minecraft:clay_ball"
+  },
+  "result": {
+    "id": "frontdeco:carrelage",
+    "count": 8
+  }
+}

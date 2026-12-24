@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "frontdeco:block/television"
+    },
+    "facing=east": {
+      "model": "frontdeco:block/television",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "frontdeco:block/television",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "frontdeco:block/television",
+      "y": 270
+    }
+  }
+}

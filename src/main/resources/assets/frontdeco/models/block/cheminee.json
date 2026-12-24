@@ -1,0 +1,203 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "metal_noir": "frontdeco:block/metal_noir",
+    "pierre": "frontdeco:block/pierre",
+    "feu": "frontdeco:block/feu",
+    "particle": "frontdeco:block/feu"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        6
+      ],
+      "to": [
+        3,
+        13,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#pierre"
+        },
+        "south": {
+          "texture": "#pierre"
+        },
+        "east": {
+          "texture": "#pierre"
+        },
+        "west": {
+          "texture": "#pierre"
+        },
+        "up": {
+          "texture": "#pierre"
+        },
+        "down": {
+          "texture": "#pierre"
+        }
+      }
+    },
+    {
+      "from": [
+        13,
+        0,
+        6
+      ],
+      "to": [
+        16,
+        13,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#pierre"
+        },
+        "south": {
+          "texture": "#pierre"
+        },
+        "east": {
+          "texture": "#pierre"
+        },
+        "west": {
+          "texture": "#pierre"
+        },
+        "up": {
+          "texture": "#pierre"
+        },
+        "down": {
+          "texture": "#pierre"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        0,
+        14
+      ],
+      "to": [
+        13,
+        13,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#pierre"
+        },
+        "south": {
+          "texture": "#pierre"
+        },
+        "east": {
+          "texture": "#pierre"
+        },
+        "west": {
+          "texture": "#pierre"
+        },
+        "up": {
+          "texture": "#pierre"
+        },
+        "down": {
+          "texture": "#pierre"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        13,
+        5
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#pierre"
+        },
+        "south": {
+          "texture": "#pierre"
+        },
+        "east": {
+          "texture": "#pierre"
+        },
+        "west": {
+          "texture": "#pierre"
+        },
+        "up": {
+          "texture": "#pierre"
+        },
+        "down": {
+          "texture": "#pierre"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        0,
+        7
+      ],
+      "to": [
+        13,
+        1,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#metal_noir"
+        },
+        "south": {
+          "texture": "#metal_noir"
+        },
+        "east": {
+          "texture": "#metal_noir"
+        },
+        "west": {
+          "texture": "#metal_noir"
+        },
+        "up": {
+          "texture": "#metal_noir"
+        },
+        "down": {
+          "texture": "#metal_noir"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        1,
+        9
+      ],
+      "to": [
+        11,
+        7,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#feu"
+        },
+        "south": {
+          "texture": "#feu"
+        },
+        "east": {
+          "texture": "#feu"
+        },
+        "west": {
+          "texture": "#feu"
+        },
+        "up": {
+          "texture": "#feu"
+        },
+        "down": {
+          "texture": "#feu"
+        }
+      }
+    }
+  ]
+}

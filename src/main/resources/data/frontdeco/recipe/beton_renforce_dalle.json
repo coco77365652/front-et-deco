@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AAA"
+  ],
+  "key": {
+    "A": "frontdeco:beton_renforce"
+  },
+  "result": {
+    "id": "frontdeco:beton_renforce_dalle",
+    "count": 6
+  }
+}

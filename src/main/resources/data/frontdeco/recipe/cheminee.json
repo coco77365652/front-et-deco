@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "B B",
+    "BCB"
+  ],
+  "key": {
+    "B": "minecraft:bricks",
+    "C": "minecraft:campfire"
+  },
+  "result": {
+    "id": "frontdeco:cheminee",
+    "count": 1
+  }
+}

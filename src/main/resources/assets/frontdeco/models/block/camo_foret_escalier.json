@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "frontdeco:block/camo_foret",
+    "top": "frontdeco:block/camo_foret",
+    "side": "frontdeco:block/camo_foret"
+  }
+}

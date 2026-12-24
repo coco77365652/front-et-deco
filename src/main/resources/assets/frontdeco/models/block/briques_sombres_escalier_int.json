@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "frontdeco:block/briques_sombres",
+    "top": "frontdeco:block/briques_sombres",
+    "side": "frontdeco:block/briques_sombres"
+  }
+}

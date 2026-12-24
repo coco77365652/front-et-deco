@@ -1,0 +1,107 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "acier": "frontdeco:block/acier",
+    "metal_noir": "frontdeco:block/metal_noir",
+    "lumiere": "frontdeco:block/lumiere",
+    "particle": "frontdeco:block/acier"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        0,
+        6
+      ],
+      "to": [
+        10,
+        1,
+        10
+      ],
+      "faces": {
+        "north": {
+          "texture": "#metal_noir"
+        },
+        "south": {
+          "texture": "#metal_noir"
+        },
+        "east": {
+          "texture": "#metal_noir"
+        },
+        "west": {
+          "texture": "#metal_noir"
+        },
+        "up": {
+          "texture": "#metal_noir"
+        },
+        "down": {
+          "texture": "#metal_noir"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        1,
+        7
+      ],
+      "to": [
+        9,
+        7,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#acier"
+        },
+        "south": {
+          "texture": "#acier"
+        },
+        "east": {
+          "texture": "#acier"
+        },
+        "west": {
+          "texture": "#acier"
+        },
+        "up": {
+          "texture": "#acier"
+        },
+        "down": {
+          "texture": "#acier"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        7,
+        4
+      ],
+      "to": [
+        12,
+        12,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lumiere"
+        },
+        "south": {
+          "texture": "#lumiere"
+        },
+        "east": {
+          "texture": "#lumiere"
+        },
+        "west": {
+          "texture": "#lumiere"
+        },
+        "up": {
+          "texture": "#lumiere"
+        },
+        "down": {
+          "texture": "#lumiere"
+        }
+      }
+    }
+  ]
+}

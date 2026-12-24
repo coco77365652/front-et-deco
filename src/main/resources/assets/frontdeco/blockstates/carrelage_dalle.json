@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "frontdeco:block/carrelage_dalle"
+    },
+    "type=top": {
+      "model": "frontdeco:block/carrelage_dalle_haut"
+    },
+    "type=double": {
+      "model": "frontdeco:block/carrelage"
+    }
+  }
+}

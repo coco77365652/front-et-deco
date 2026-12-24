@@ -1,0 +1,140 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "feuilles": "frontdeco:block/feuilles",
+    "bois": "frontdeco:block/bois",
+    "tissu_rouge": "frontdeco:block/tissu_rouge",
+    "terre": "frontdeco:block/terre",
+    "particle": "frontdeco:block/bois"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        14,
+        7,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#bois"
+        },
+        "south": {
+          "texture": "#bois"
+        },
+        "east": {
+          "texture": "#bois"
+        },
+        "west": {
+          "texture": "#bois"
+        },
+        "up": {
+          "texture": "#bois"
+        },
+        "down": {
+          "texture": "#bois"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        7,
+        3
+      ],
+      "to": [
+        13,
+        8,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#terre"
+        },
+        "south": {
+          "texture": "#terre"
+        },
+        "east": {
+          "texture": "#terre"
+        },
+        "west": {
+          "texture": "#terre"
+        },
+        "up": {
+          "texture": "#terre"
+        },
+        "down": {
+          "texture": "#terre"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        8,
+        4
+      ],
+      "to": [
+        12,
+        14,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#feuilles"
+        },
+        "south": {
+          "texture": "#feuilles"
+        },
+        "east": {
+          "texture": "#feuilles"
+        },
+        "west": {
+          "texture": "#feuilles"
+        },
+        "up": {
+          "texture": "#feuilles"
+        },
+        "down": {
+          "texture": "#feuilles"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        14,
+        7
+      ],
+      "to": [
+        9,
+        16,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#tissu_rouge"
+        },
+        "south": {
+          "texture": "#tissu_rouge"
+        },
+        "east": {
+          "texture": "#tissu_rouge"
+        },
+        "west": {
+          "texture": "#tissu_rouge"
+        },
+        "up": {
+          "texture": "#tissu_rouge"
+        },
+        "down": {
+          "texture": "#tissu_rouge"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IRI",
+    "III",
+    " W "
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "W": "minecraft:oak_planks",
+    "R": "minecraft:redstone_block"
+  },
+  "result": {
+    "id": "frontdeco:bazooka",
+    "count": 1
+  }
+}

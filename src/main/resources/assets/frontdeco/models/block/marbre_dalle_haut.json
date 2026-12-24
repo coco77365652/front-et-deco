@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "frontdeco:block/marbre",
+    "top": "frontdeco:block/marbre",
+    "side": "frontdeco:block/marbre"
+  }
+}

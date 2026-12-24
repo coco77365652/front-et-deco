@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "frontdeco",
+  "version": "${version}",
+  "name": "Front et Déco",
+  "description": "Déco, guerre et zombies.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "fr.frontdeco.FrontDeco"
+    ],
+    "client": [
+      "fr.frontdeco.client.FrontDecoClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

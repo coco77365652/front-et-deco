@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "frontdeco:block/briques_sombres_dalle"
+    },
+    "type=top": {
+      "model": "frontdeco:block/briques_sombres_dalle_haut"
+    },
+    "type=double": {
+      "model": "frontdeco:block/briques_sombres"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "W  ",
+    "WWW",
+    "PPP"
+  ],
+  "key": {
+    "W": "minecraft:blue_wool",
+    "P": "minecraft:oak_planks"
+  },
+  "result": {
+    "id": "frontdeco:canape",
+    "count": 1
+  }
+}

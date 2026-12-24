@@ -1,0 +1,137 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "tissu_bleu": "frontdeco:block/tissu_bleu",
+    "particle": "frontdeco:block/tissu_bleu"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        1
+      ],
+      "to": [
+        16,
+        7,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#tissu_bleu"
+        },
+        "south": {
+          "texture": "#tissu_bleu"
+        },
+        "east": {
+          "texture": "#tissu_bleu"
+        },
+        "west": {
+          "texture": "#tissu_bleu"
+        },
+        "up": {
+          "texture": "#tissu_bleu"
+        },
+        "down": {
+          "texture": "#tissu_bleu"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        7,
+        11
+      ],
+      "to": [
+        16,
+        15,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#tissu_bleu"
+        },
+        "south": {
+          "texture": "#tissu_bleu"
+        },
+        "east": {
+          "texture": "#tissu_bleu"
+        },
+        "west": {
+          "texture": "#tissu_bleu"
+        },
+        "up": {
+          "texture": "#tissu_bleu"
+        },
+        "down": {
+          "texture": "#tissu_bleu"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        7,
+        1
+      ],
+      "to": [
+        3,
+        10,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#tissu_bleu"
+        },
+        "south": {
+          "texture": "#tissu_bleu"
+        },
+        "east": {
+          "texture": "#tissu_bleu"
+        },
+        "west": {
+          "texture": "#tissu_bleu"
+        },
+        "up": {
+          "texture": "#tissu_bleu"
+        },
+        "down": {
+          "texture": "#tissu_bleu"
+        }
+      }
+    },
+    {
+      "from": [
+        13,
+        7,
+        1
+      ],
+      "to": [
+        16,
+        10,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#tissu_bleu"
+        },
+        "south": {
+          "texture": "#tissu_bleu"
+        },
+        "east": {
+          "texture": "#tissu_bleu"
+        },
+        "west": {
+          "texture": "#tissu_bleu"
+        },
+        "up": {
+          "texture": "#tissu_bleu"
+        },
+        "down": {
+          "texture": "#tissu_bleu"
+        }
+      }
+    }
+  ]
+}

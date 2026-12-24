@@ -1,0 +1,138 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "metal_noir": "frontdeco:block/metal_noir",
+    "ecran": "frontdeco:block/ecran",
+    "particle": "frontdeco:block/ecran"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        0,
+        6
+      ],
+      "to": [
+        11,
+        1,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#metal_noir"
+        },
+        "south": {
+          "texture": "#metal_noir"
+        },
+        "east": {
+          "texture": "#metal_noir"
+        },
+        "west": {
+          "texture": "#metal_noir"
+        },
+        "up": {
+          "texture": "#metal_noir"
+        },
+        "down": {
+          "texture": "#metal_noir"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        1,
+        8
+      ],
+      "to": [
+        9,
+        4,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#metal_noir"
+        },
+        "south": {
+          "texture": "#metal_noir"
+        },
+        "east": {
+          "texture": "#metal_noir"
+        },
+        "west": {
+          "texture": "#metal_noir"
+        },
+        "up": {
+          "texture": "#metal_noir"
+        },
+        "down": {
+          "texture": "#metal_noir"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        8
+      ],
+      "to": [
+        16,
+        15,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#metal_noir"
+        },
+        "south": {
+          "texture": "#metal_noir"
+        },
+        "east": {
+          "texture": "#metal_noir"
+        },
+        "west": {
+          "texture": "#metal_noir"
+        },
+        "up": {
+          "texture": "#metal_noir"
+        },
+        "down": {
+          "texture": "#metal_noir"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        5,
+        7
+      ],
+      "to": [
+        15,
+        14,
+        8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#ecran"
+        },
+        "south": {
+          "texture": "#ecran"
+        },
+        "east": {
+          "texture": "#ecran"
+        },
+        "west": {
+          "texture": "#ecran"
+        },
+        "up": {
+          "texture": "#ecran"
+        },
+        "down": {
+          "texture": "#ecran"
+        }
+      }
+    }
+  ]
+}

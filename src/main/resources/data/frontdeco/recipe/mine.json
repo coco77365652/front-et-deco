@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " P ",
+    "ITI"
+  ],
+  "key": {
+    "P": "minecraft:stone_pressure_plate",
+    "I": "minecraft:iron_ingot",
+    "T": "minecraft:tnt"
+  },
+  "result": {
+    "id": "frontdeco:mine",
+    "count": 2
+  }
+}

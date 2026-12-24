@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "frontdeco:block/table"
+    },
+    "facing=east": {
+      "model": "frontdeco:block/table",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "frontdeco:block/table",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "frontdeco:block/table",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S",
+    "D",
+    "P"
+  ],
+  "key": {
+    "S": "minecraft:wheat_seeds",
+    "D": "minecraft:dirt",
+    "P": "minecraft:flower_pot"
+  },
+  "result": {
+    "id": "frontdeco:pot_de_fleurs",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "A  ",
+    "AA ",
+    "AAA"
+  ],
+  "key": {
+    "A": "frontdeco:carrelage"
+  },
+  "result": {
+    "id": "frontdeco:carrelage_escalier",
+    "count": 4
+  }
+}

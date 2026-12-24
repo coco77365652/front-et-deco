@@ -1,0 +1,74 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "acier": "frontdeco:block/acier",
+    "tissu_rouge": "frontdeco:block/tissu_rouge",
+    "particle": "frontdeco:block/acier"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        7
+      ],
+      "to": [
+        3,
+        16,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#acier"
+        },
+        "south": {
+          "texture": "#acier"
+        },
+        "east": {
+          "texture": "#acier"
+        },
+        "west": {
+          "texture": "#acier"
+        },
+        "up": {
+          "texture": "#acier"
+        },
+        "down": {
+          "texture": "#acier"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        8,
+        7.5
+      ],
+      "to": [
+        15,
+        16,
+        8.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#tissu_rouge"
+        },
+        "south": {
+          "texture": "#tissu_rouge"
+        },
+        "east": {
+          "texture": "#tissu_rouge"
+        },
+        "west": {
+          "texture": "#tissu_rouge"
+        },
+        "up": {
+          "texture": "#tissu_rouge"
+        },
+        "down": {
+          "texture": "#tissu_rouge"
+        }
+      }
+    }
+  ]
+}

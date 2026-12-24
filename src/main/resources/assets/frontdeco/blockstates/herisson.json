@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "frontdeco:block/herisson"
+    },
+    "facing=east": {
+      "model": "frontdeco:block/herisson",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "frontdeco:block/herisson",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "frontdeco:block/herisson",
+      "y": 270
+    }
+  }
+}

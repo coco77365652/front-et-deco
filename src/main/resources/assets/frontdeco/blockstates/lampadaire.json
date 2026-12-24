@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "frontdeco:block/lampadaire"
+    },
+    "facing=east": {
+      "model": "frontdeco:block/lampadaire",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "frontdeco:block/lampadaire",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "frontdeco:block/lampadaire",
+      "y": 270
+    }
+  }
+}

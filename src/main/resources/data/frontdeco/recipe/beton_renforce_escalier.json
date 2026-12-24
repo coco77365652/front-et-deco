@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "A  ",
+    "AA ",
+    "AAA"
+  ],
+  "key": {
+    "A": "frontdeco:beton_renforce"
+  },
+  "result": {
+    "id": "frontdeco:beton_renforce_escalier",
+    "count": 4
+  }
+}

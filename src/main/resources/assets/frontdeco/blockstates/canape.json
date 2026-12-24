@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "frontdeco:block/canape"
+    },
+    "facing=east": {
+      "model": "frontdeco:block/canape",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "frontdeco:block/canape",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "frontdeco:block/canape",
+      "y": 270
+    }
+  }
+}

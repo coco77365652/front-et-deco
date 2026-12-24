@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "frontdeco:block/pot_de_fleurs"
+    },
+    "facing=east": {
+      "model": "frontdeco:block/pot_de_fleurs",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "frontdeco:block/pot_de_fleurs",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "frontdeco:block/pot_de_fleurs",
+      "y": 270
+    }
+  }
+}

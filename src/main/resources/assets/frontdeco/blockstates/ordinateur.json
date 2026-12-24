@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "frontdeco:block/ordinateur"
+    },
+    "facing=east": {
+      "model": "frontdeco:block/ordinateur",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "frontdeco:block/ordinateur",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "frontdeco:block/ordinateur",
+      "y": 270
+    }
+  }
+}

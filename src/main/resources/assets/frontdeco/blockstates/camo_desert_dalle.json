@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "frontdeco:block/camo_desert_dalle"
+    },
+    "type=top": {
+      "model": "frontdeco:block/camo_desert_dalle_haut"
+    },
+    "type=double": {
+      "model": "frontdeco:block/camo_desert"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AB",
+    "BA"
+  ],
+  "key": {
+    "A": "minecraft:cobblestone",
+    "B": "minecraft:quartz"
+  },
+  "result": {
+    "id": "frontdeco:marbre",
+    "count": 8
+  }
+}

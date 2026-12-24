@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "WSW"
+  ],
+  "key": {
+    "S": "minecraft:sand",
+    "W": "minecraft:string"
+  },
+  "result": {
+    "id": "frontdeco:sacs_de_sable",
+    "count": 6
+  }
+}

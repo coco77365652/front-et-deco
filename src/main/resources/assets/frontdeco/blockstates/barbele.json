@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "frontdeco:block/barbele"
+    },
+    "facing=east": {
+      "model": "frontdeco:block/barbele",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "frontdeco:block/barbele",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "frontdeco:block/barbele",
+      "y": 270
+    }
+  }
+}

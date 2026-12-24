@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AAA"
+  ],
+  "key": {
+    "A": "frontdeco:briques_marbre"
+  },
+  "result": {
+    "id": "frontdeco:briques_marbre_dalle",
+    "count": 6
+  }
+}

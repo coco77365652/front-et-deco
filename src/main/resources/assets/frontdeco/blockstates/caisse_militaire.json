@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "frontdeco:block/caisse_militaire"
+    },
+    "facing=east": {
+      "model": "frontdeco:block/caisse_militaire",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "frontdeco:block/caisse_militaire",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "frontdeco:block/caisse_militaire",
+      "y": 270
+    }
+  }
+}

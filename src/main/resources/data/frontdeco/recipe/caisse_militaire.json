@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PPP",
+    "PGP",
+    "PPP"
+  ],
+  "key": {
+    "P": "minecraft:spruce_planks",
+    "G": "minecraft:green_dye"
+  },
+  "result": {
+    "id": "frontdeco:caisse_militaire",
+    "count": 2
+  }
+}

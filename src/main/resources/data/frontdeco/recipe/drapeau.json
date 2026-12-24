@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SWW",
+    "S  ",
+    "S  "
+  ],
+  "key": {
+    "S": "minecraft:stick",
+    "W": "minecraft:red_wool"
+  },
+  "result": {
+    "id": "frontdeco:drapeau",
+    "count": 1
+  }
+}
